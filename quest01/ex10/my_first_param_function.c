@@ -11,5 +11,6 @@ int main() {
     detonation_in(timer);
     timer--;
   }
+  
   return 0;
 }
