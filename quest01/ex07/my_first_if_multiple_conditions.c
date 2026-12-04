@@ -11,8 +11,10 @@ int main() {
   if (a > b && a < c && a == d) {
     printf("a is bigger than b AND smaller than c AND equal to d\n");
   }
+
   if (z > a || y  > a) {
     printf("z OR y are bigger than a\n");
   }
+  
   return 0;
 }
