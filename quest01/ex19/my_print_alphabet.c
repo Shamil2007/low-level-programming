@@ -10,5 +10,6 @@ void my_print_alphabet() {
     for (int i = 0; alpha[i] != '\0'; i++) {
         my_putchar(alpha[i]);
     }
+    
     my_putchar('\n');
 }
